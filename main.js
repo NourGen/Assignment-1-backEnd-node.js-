@@ -144,10 +144,10 @@
 • Input Example: 1, 2, 3, 4, 5
 • Output Example: 15
 */
-// function sum(n1, n2, n3, n4, n5) {
-//   return n1 + n2 + n3 + n4 + n5;
-// }
-// console.log(sum(1,2,3,4,5));
+function sum(...numbers) {
+  return numbers;
+}
+console.log(sum(1,2,3,4,5,6));
 /*
 12. Write a function that returns a promise which resolves after 3 seconds with a 'Success' message. (0.5 Grade)
 • Output Example: “Success”
