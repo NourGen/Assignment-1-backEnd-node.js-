@@ -145,9 +145,13 @@
 • Output Example: 15
 */
 function sum(...numbers) {
-  return numbers;
+  let sum = 0;
+  for (let i = 0; i < numbers.length; i++) {
+    sum += numbers[i];
+  }
+  return sum;
 }
-console.log(sum(1,2,3,4,5,6));
+console.log(sum(1, 2, 3, 4, 5));
 /*
 12. Write a function that returns a promise which resolves after 3 seconds with a 'Success' message. (0.5 Grade)
 • Output Example: “Success”
